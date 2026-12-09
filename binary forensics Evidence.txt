@@ -1,0 +1,62 @@
+DIGITAL FORENSICS – EVIDENCE REPORT
+=================================
+
+Case / Evidence ID: STUDENT_24
+Evidence filename: STUDENT_24.bin
+Evidence type: Binary file
+File size: 976 bytes
+
+1. PURPOSE
+This report records the original file information and the findings obtained
+during the preliminary decoding of STUDENT_24.bin.
+
+2. ORIGINAL EVIDENCE
+The original binary file should be preserved without modification.
+All examination should be performed on a working copy where possible.
+
+3. FILE IDENTIFICATION
+Magic signature: CIUF
+Version: 1
+Record count: 20
+Record size: 48 bytes
+Header size: 16 bytes
+Total file size: 976 bytes
+
+4. INTEGRITY HASH
+Algorithm: SHA-256
+Hash: bab58185a5e17d1302a297cac7aaf452dfd4bb8c679a18858ab20e7351238099
+
+The SHA-256 value can be used to check whether a later copy of the original
+file has changed. Matching hashes indicate matching file contents.
+
+5. PRELIMINARY EXAMINATION FINDINGS
+The file is structured binary data rather than an ordinary plain-text file.
+The decoded structure contains records with filenames and payload data.
+Some payloads appear to contain text, some contain numeric data, and records
+with a .gps filename appear to contain floating-point coordinate-like values.
+
+One record identified as scan_59.gps was reported with an unexpected type
+code. This is an anomaly requiring further validation; it is not, by itself,
+proof of tampering or malicious activity.
+
+6. EVIDENCE HANDLING NOTES
+- Preserve the original STUDENT_24.bin file.
+- Do not edit or overwrite the original evidence.
+- Record the date, time, examiner, and tools used during examination.
+- Keep screenshots and decoded output as separate working evidence.
+- Verify the SHA-256 hash again after copying or transferring the file.
+
+7. LIMITATIONS
+The meanings of all metadata fields and the exact meaning of every numeric
+payload are not established by the file structure alone. Findings should be
+described as preliminary unless independently validated.
+
+8. CONCLUSION
+The examined file is a 976-byte structured binary file with a CIUF signature,
+version 1, and 20 records. The SHA-256 hash above documents the file's
+current contents. Further interpretation of unusual records requires
+validation against the assignment's format specification.
+
+Examiner name: __________________________
+Date of examination: ____________________
+Tools used: _____________________________
