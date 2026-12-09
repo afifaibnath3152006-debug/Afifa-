@@ -1,0 +1,186 @@
+STUDENT_24.BIN - BINARY FILE DECODING REPORT
+================================================
+
+1. FILE HEADER
+Magic signature: CIUF
+Version: 1
+Number of records: 20
+Record size: 48 bytes
+Header size: 16 bytes
+Total file size: 976 bytes
+
+2. DECODED RECORDS
+
+Record 1:
+  File name: note_25.txt
+  Field 1: 227 (0x00E3)
+  Type code: 0x01A1
+  Data length: 3 bytes
+  Field 2: 330 (0x014A)
+  Decoded text: ser
+
+Record 2:
+  File name: memo_80.txt
+  Field 1: 843 (0x034B)
+  Type code: 0x01A1
+  Data length: 22 bytes
+  Field 2: 2251 (0x08CB)
+  Decoded text: pattern river invoicex
+
+Record 3:
+  File name: photo_66.dat
+  Field 1: 764 (0x02FC)
+  Type code: 0x02A1
+  Data length: 20 bytes
+  Field 2: 773 (0x0305)
+  Data as little-endian unsigned 32-bit integers: 5519, 4443, 5321, 8408, 5387
+
+Record 4:
+  File name: dump_94.gps
+  Field 1: 766 (0x02FE)
+  Type code: 0x03D0
+  Data length: 8 bytes
+  Field 2: 803 (0x0323)
+  Latitude-like float: 22.009081
+  Longitude-like float: 91.209259
+  NOTE: GPS filename but unexpected type code; verify record.
+
+Record 5:
+  File name: dump_15.txt
+  Field 1: 551 (0x0227)
+  Type code: 0x01D0
+  Data length: 16 bytes
+  Field 2: 1549 (0x060D)
+  Decoded text: draft meeting ar
+
+Record 6:
+  File name: track_54.dat
+  Field 1: 643 (0x0283)
+  Type code: 0x02A1
+  Data length: 16 bytes
+  Field 2: 1132 (0x046C)
+  Data as little-endian unsigned 32-bit integers: 9812, 4880, 4294966954, 7181
+
+Record 7:
+  File name: scan_17.txt
+  Field 1: 525 (0x020D)
+  Type code: 0x01A1
+  Data length: 6 bytes
+  Field 2: 668 (0x029C)
+  Decoded text: report
+
+Record 8:
+  File name: track_74.dat
+  Field 1: 452 (0x01C4)
+  Type code: 0x02A1
+  Data length: 20 bytes
+  Field 2: 480 (0x01E0)
+  Data as little-endian unsigned 32-bit integers: 9525, 2093, 3970, 9513, 8019
+
+Record 9:
+  File name: memo_32.txt
+  Field 1: 467 (0x01D3)
+  Type code: 0x0100
+  Data length: 19 bytes
+  Field 2: 1928 (0x0788)
+  Decoded text: student pattern sig
+
+Record 10:
+  File name: note_87.dat
+  Field 1: 683 (0x02AB)
+  Type code: 0x02A1
+  Data length: 4 bytes
+  Field 2: 234 (0x00EA)
+  Data as little-endian unsigned 32-bit integers: 6609
+
+Record 11:
+  File name: note_71.gps
+  Field 1: 449 (0x01C1)
+  Type code: 0x03A1
+  Data length: 8 bytes
+  Field 2: 1053 (0x041D)
+  Latitude-like float: 22.973944
+  Longitude-like float: 92.046196
+
+Record 12:
+  File name: scan_39.gps
+  Field 1: 853 (0x0355)
+  Type code: 0x03A1
+  Data length: 8 bytes
+  Field 2: 934 (0x03A6)
+  Latitude-like float: 22.219694
+  Longitude-like float: 92.158684
+
+Record 13:
+  File name: photo_15.dat
+  Field 1: 694 (0x02B6)
+  Type code: 0x02A1
+  Data length: 20 bytes
+  Field 2: 1412 (0x0584)
+  Data as little-endian unsigned 32-bit integers: 5664, 6896, 4294967112, 4723, 632
+
+Record 14:
+  File name: scan_23.txt
+  Field 1: 450 (0x01C2)
+  Type code: 0x01D0
+  Data length: 6 bytes
+  Field 2: 642 (0x0282)
+  Decoded text: meetin
+
+Record 15:
+  File name: scan_59.gps
+  Field 1: 243 (0x00F3)
+  Type code: 0x7ED0
+  Data length: 8 bytes
+  Field 2: 1025 (0x0401)
+  Latitude-like float: 22.598652
+  Longitude-like float: 91.364304
+  NOTE: GPS filename but unexpected type code; verify record.
+
+Record 16:
+  File name: memo_62.dat
+  Field 1: 357 (0x0165)
+  Type code: 0x02A1
+  Data length: 24 bytes
+  Field 2: 1230 (0x04CE)
+  Data as little-endian unsigned 32-bit integers: 4816, 7825, 2217, 7847, 4839, 8621
+
+Record 17:
+  File name: sensor_46.gps
+  Field 1: 132 (0x0084)
+  Type code: 0x03A1
+  Data length: 8 bytes
+  Field 2: 806 (0x0326)
+  Latitude-like float: 22.158230
+  Longitude-like float: 91.709946
+
+Record 18:
+  File name: dump_90.txt
+  Field 1: 267 (0x010B)
+  Type code: 0x01A1
+  Data length: 14 bytes
+  Field 2: 1444 (0x05A4)
+  Decoded text: student archiv
+
+Record 19:
+  File name: sensor_90.gps
+  Field 1: 505 (0x01F9)
+  Type code: 0x03A1
+  Data length: 8 bytes
+  Field 2: 1113 (0x0459)
+  Latitude-like float: 22.127291
+  Longitude-like float: 92.429420
+
+Record 20:
+  File name: log_92.dat
+  Field 1: 493 (0x01ED)
+  Type code: 0x02A1
+  Data length: 12 bytes
+  Field 2: 414 (0x019E)
+  Data as little-endian unsigned 32-bit integers: 5925, 2176, 473
+
+3. CONCLUSION
+The file is a structured binary container, not ordinary plain text. Its header identifies the format as CIUF, version 1, with 20 fixed-size records. The records contain filenames and payload data. Text records can be read as ASCII, GPS records appear to store two little-endian floating-point values, and .dat records contain binary numeric values. Record 15 (scan_59.gps) has an unexpected type code (0x7ED0), so it should be treated as an anomaly and checked rather than assumed to be valid GPS data.
+
+4. LIMITATIONS
+The meaning of the two 16-bit metadata fields in each record and the exact semantic meaning of .dat numeric values are not defined by the file itself. They are reported as raw decoded values, not assigned unsupported meanings.
